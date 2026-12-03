@@ -1,0 +1,38 @@
+{
+  "case_id": "MAINLINE-1396",
+  "claims": [
+    "reviewed-source-matches-hash",
+    "promised-local-resolution",
+    "no-transport-in-reviewed-module"
+  ],
+  "covers": [
+    {
+      "path": "mojiao/reviewed_resolver.py",
+      "sha256": "0ae44c6c251333fc03cb35e682add40fa8f4a5241d776ecfac1d96e2b5ce42c9"
+    },
+    {
+      "format": "mojiao-dictionary/2",
+      "list_id": "school-promised-2026Q4",
+      "path": "wordlists/school-promised-modern-2.1.0.json",
+      "promised": true,
+      "sha256": "f385a749c920991c77dd3fbd81521e1a5bf1f1b635f9105104fbf79fb1907076",
+      "version": "2.1.0"
+    },
+    {
+      "path": "contracts/caller-modern-v2.json",
+      "sha256": "96e1b1b04a1424e6e6d20838bce453879475a0a7fb42acc3933d298bc8ea1048"
+    }
+  ],
+  "does_not_cover": [
+    "any native reimplementation",
+    "old-id compatibility adapter",
+    "modified or future word lists",
+    "classroom packaging or installation"
+  ],
+  "endorsement_id": "END-MAIN-1396",
+  "git_commit": "06e4cb2cc91a22dbb680a1e41ae4436121c26a84",
+  "issued_for": "main reviewed resolver and its reviewed dictionary",
+  "key_id": "fictional-publisher-ed25519-2026Q4",
+  "signature": "oV20xT7OQSFaZahKuJh/zcroqrTWd+KpMkNZ0s++OXG4wiF47rz7nGwabkRHaEAmZynQRaD7KXDYJ+KRKS7eCA==",
+  "signature_algorithm": "Ed25519"
+}
